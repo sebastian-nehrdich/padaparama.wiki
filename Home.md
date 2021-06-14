@@ -1,2 +1,2 @@
 # Padaparama Wiki 
-Bitte klicken sie hier für das [Andhagaja Wiki](#andhagaja)! 
+Bitte klicken sie hier für das [Andhagaja Wiki](Andhagaja)! 
