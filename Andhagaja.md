@@ -97,7 +97,7 @@ restlessnes, mental agitation
 
 **Mātrika**
 
-- in den [pañcasaptatidharmāḥ](###pañcasaptatidharmāḥ) unter kleśamahābhūmika
+- in den [pañcasaptatidharmāḥ](#pañcasaptatidharmāḥ) unter kleśamahābhūmika
 
 - in den ṣaṭ samādhyāvaraṇāni
 
@@ -116,7 +116,7 @@ restlessnes, mental agitation
 abhimānaḥ ist gebildet aus abhi (lat. ob-; bezüglich, darüberhinaus, über)+ Denominativ von māna "Ehre" (KEWA622), von man "meinen, vermuthen, denken, halten für" welches von PIE *men- "denken" kommen soll (KEWA583). *meinen* ist jedoch nicht verwandt. Aber z.B. Kom**men**tar, Monu**men**t, **Mon**itor (das was mahnt, denkend macht) (IEW 726-728).
 
 
-- [pañcaviṣa](###pañcakleśaviṣa)
+- [pañcaviṣa](#pañcakleśaviṣa)
 
 ---
 ### *adveṣa*
@@ -155,7 +155,7 @@ Hara, Minoru. "A Note on the Sanskrit Word Ní-tya-." Journal of the American Or
 ---
 ### *anityata*
 
-- [pañcasaptatidharmāḥ](###pañcasaptatidharmāḥ)
+- [pañcasaptatidharmāḥ](#pañcasaptatidharmāḥ)
 
 ---
 
@@ -227,7 +227,7 @@ in manchen Manuskripten wohl auch als avalokitasvara zu finden, deshalb 観音
 
 ### ***avadāna***
 
-Auf-gabe; das was ein Bodhisattva zu tun hat, bzw. was er aufzugeben hat. Daher auch *Avadānaśataka*, also *Die Hundert Aufgaben*, die von hundert aussergewöhnlichen, *auf-opfer*-ungsvollen Taten des Bodhisattva berichten. *vyavadāna, paryāvadāna und paryāvadāpana* werden häufig mit Reinigung übersetzt, wohl entspricht diesem Begriffsfeld aber eher eine vollkommene *Auf-gabe*, *Ab-gabe* im Sinne eines Loswerdens, mitunter sogar eines Abschneidens von z.B. den [kleśa](###kleśa).
+Auf-gabe; das was ein Bodhisattva zu tun hat, bzw. was er aufzugeben hat. Daher auch *Avadānaśataka*, also *Die Hundert Aufgaben*, die von hundert aussergewöhnlichen, *auf-opfer*-ungsvollen Taten des Bodhisattva berichten. *vyavadāna, paryāvadāna und paryāvadāpana* werden häufig mit Reinigung übersetzt, wohl entspricht diesem Begriffsfeld aber eher eine vollkommene *Auf-gabe*, *Ab-gabe* im Sinne eines Loswerdens, mitunter sogar eines Abschneidens von z.B. den [kleśa](#kleśa).
 
 ---
 
@@ -277,7 +277,7 @@ a-vidyā von √vid "wissen, erkenne" von PIE *u̯(e)id-2 (IEW1125-1127); lat. *
 
 \84. aśītyanuvyañjanāni / tadyathā - tāmranakhatā / srigdhanakhatā / tuṅganakhatā / chatrāṅgulitā / citrāṅgulitā / anupūrvāṅgulitā / gūḍhaśiratā / nigranthiśiratā / gūḍhagulphatā / aviṣamapādatā / siṃhavikrāntagāmitā / nāgavikrāntagāmitā / haṃsavikrāntagāmitā / vṛṣabhavikrāntagāmitā / pradakṣiṇagāmitā / cārugāmitā / avakragāmitā / vṛttagātratā / mṛṣṭagātratā / anupūrvagātratā / śucigātratā / mṛdugātratā / viśuddhagātratā / paripūrṇavyañjanatā / pṛthucārumaṇḍalagātratā / samakramatā / viśuddhanetratā / sukumāragātratā / adīnagātratā / utsāhagātratā / gambhīrakukṣitā / prasannagātratā / suvibhaktāṅgapratyaṅgatā / vitimiraśuddhālokatā / vṛttakukṣitā / mṛṣṭakukṣitā / abhugnakukṣitā / kṣāmakukṣitā / (**Dhs, Vaidya 335**) pradakṣiṇāvartanābhitā / samantaprāsādikatā / śucisamudāratā / vyapagatatilakagātratā / tūlasadṛśasukumārapāṇitā / snigdhapāṇilekhatā / gambhīrapāṇilekhatā / āyatapāṇilekhatā / nātyāyatavacanatā / bimbapratibimboṣṭhatā / mṛdujivhatā / tanujivhatā / raktajihvatā / meghagarjitaghoṣatā / madhuracārumañjusvaratā / vṛttadaṃṣṭratā / tīkṣṇaṃdaṃṣṭratā / śūkladaṃṣṭratā / samadaṃṣṭratā / anupūrvadaṃṣṭratā / tuṅganāsatā / śucināsatā / viśālanayanatā / citrapakṣmatā / sitāsitakamaladalanayanatā / āyatabhrūkatā / śuklabhrūkatā / susnigdhabhrūkatā / pīnāyatabhujalatā / samakarṇatā / anupahatakarṇendriyatā / avimlānalalāṭatā / pṛthulalāṭatā / suparipūrṇottamāṅgatā / bhramarasadṛśakeśatā / citrakeśatā / guḍākeśatā / asaṃmuṇitakeśatā / aparuṣakeśatā / surabhikeśatā / śrīvatsamuktikanandyāvartalakṣitapāṇipādatalatā ceti //
 
-s. [dvātriṃśanmahāpuruṣalakṣaṇāni](###dvātriṃśanmahāpuruṣalakṣaṇāni) | 
+s. [dvātriṃśanmahāpuruṣalakṣaṇāni](#dvātriṃśanmahāpuruṣalakṣaṇāni) | 
 
 ---
 
@@ -287,7 +287,7 @@ s. [dvātriṃśanmahāpuruṣalakṣaṇāni](###dvātriṃśanmahāpuruṣalak
 
 ### aṣṭādaśa dhātavaḥ
 
-Die achtzehn **Tat**sachen, s. [dhātu](###dhātu)
+Die achtzehn **Tat**sachen, s. [dhātu](#dhātu)
 
 Die Achtzehn Fakta, d.h. die grundlegenden Faktoren der Sinneswahrnehmung (aṣṭadaśadhātu) werden u.a. im Bahudhātukasutta MN115 genannt und gliedern sich in Mittel (indriya), Objekt (viṣaya) und Gewahrsein (vijñāna) auf:
 
@@ -410,8 +410,8 @@ im Sinne der Sinnesorgane als auch allgemeinerer Fähigkeiten.
 lat. facultas
 
 - ṣaḍindriya sechs Fakultäten
-- [pañcendriyāni](###pañcendriyāni)
-- [dvāviṃśati indriyāṇi](###dvāviṃśati indriyāṇi)
+- [pañcendriyāni](#pañcendriyāni)
+- [dvāviṃśati indriyāṇi](#dvāviṃśati indriyāṇi)
 
 ## ī
 
@@ -419,7 +419,7 @@ lat. facultas
 
 Neid
 
-- [pañcakleśaviṣa](###pañcakleśaviṣa)
+- [pañcakleśaviṣa](#pañcakleśaviṣa)
 
 ## u
 
@@ -567,8 +567,8 @@ Augenfakultät
 *indriya*, lit. "Indra-artig", bzw. "kraftvoll, mächtig"
 
 - ṣaḍindriya sechs Fakultäten
-- [pañca indriyāni](###pañca indriyāni)
-- [dvāviṃśati indriyāṇi](###dvāviṃśati indriyāṇi)
+- [pañca indriyāni](#pañca indriyāni)
+- [dvāviṃśati indriyāṇi](#dvāviṃśati indriyāṇi)
 
 ---
 
@@ -669,7 +669,7 @@ cattāro satipaṭṭhānā
 
 **Mātrikā:**
 
-- [catvāri bodhisattvacaryāṇi](###catvāri bodhisattvacaryāṇi)
+- [catvāri bodhisattvacaryāṇi](#catvāri bodhisattvacaryāṇi)
 
 ---
 
@@ -810,7 +810,7 @@ Five
 
 \83. dvātriṃśallakṣaṇāni / tadyathā - cakrāṅkitapāṇipādatalatā / supratiṣṭhitapāṇipādatalatā / jālābalabaddhā(vanaddhā?)ṅgulipāṇipādatalatā / mṛdutaruṇahastapādatalatā / saptotsadatā / dīrghāṅgulitā / āyatapārṣṇitā / ṛjugātratā / utsaṅgapādatā / urdhvāgraromatā / aiṇejayaṅghatā / pralambabāhutā / koṣagatabastiguhyatā / suvarṇavarṇatā / śuklacchavitā / pradakṣiṇāvartaikaromatā / ūrṇālaṃkṛtamukhatā / siṃhapūrvāntakāyatā / susaṃvṛttaskandhatā / citāntarāṃsatā / rasarasāgratā / nyagrodhaparimaṇḍalatā / uṣṇīṣaśiraskatā / prabhūtajivhatā / siṃhahanutā / śuklahanutā / samadantatā / haṃsavikrāntagāmitā / aviraladantatā / samacatvāriṃśaddantatā / abhinīlanetratā / gopakṣanetratā ceti //
 
-s. [aśītyanuvyañjanāni](###aśītyanuvyañjanāni| ) 
+s. [aśītyanuvyañjanāni](#aśītyanuvyañjanāni| ) 
 
 ---
 
@@ -826,19 +826,19 @@ Buddhaghosa in Sumaṅgalavilāsinī (DN, sīlakkhandhavaggaṭṭhakathā, 1. b
 
 ### dvādaśāyatanāni
 
-die zwölf , s. [āyatana](###āyatana) 
+die zwölf , s. [āyatana](#āyatana) 
 
 ---
 
 ### dvāviṃśati indriyāṇi
 
-s. [indriya](###indriya)
+s. [indriya](#indriya)
 
 ---
 
 ### *dveṣa*
 
-- [pañcakleśaviṣa](###pañcakleśaviṣa)
+- [pañcakleśaviṣa](#pañcakleśaviṣa)
 
 ## dha
 
@@ -867,7 +867,7 @@ mit dhātu als Hinterglied: dharmadhātu, garbhadhātu, vajradhātu, kāmadhātu
 
 **Mātrikā:**
 
-- [aṣṭadaśa dhātavaḥ](###aṣṭadaśadhātavaḥ)
+- [aṣṭadaśa dhātavaḥ](#aṣṭadaśadhātavaḥ)
 
 
 
@@ -1000,11 +1000,11 @@ Tib. dug lnga དུག་ལྔ་
 
 Fünf Klescha-gifte:
 
-1. [rāga](###rāga)
-2. [dveṣa](###dveṣa)
-3. [moha](###moha)
-4. [abhimāna](###abhimāna)
-5. [īrṣyā](###īrṣyā)
+1. [rāga](#rāga)
+2. [dveṣa](#dveṣa)
+3. [moha](#moha)
+4. [abhimāna](#abhimāna)
+5. [īrṣyā](#īrṣyā)
 
 ------
 
@@ -1107,10 +1107,10 @@ die 75 Dharmas [des Sarvāstivāda Abhidharma]
    5. equipoise of nonperception (S. asaṃjñāsamāpatti; T. ’du shes med pa’i snyoms ’jug; C. wuxiang ding 無想定)
    6. equipoise of cessation (S. nirodhasamāpatti; T. ’gog pa’i snyoms ’jug; C. mie jin ding 滅盡定)
    7. vitality (S. jīvitendriya; T. srog gi dbang po; C. ming gen 命根)
-   8. [jāti](###jāti) Geburt
-   9. [sthiti](###sthiti)
-   10. [jarā](###jarā) Alter
-   11. [anityatā](###anityatā) 
+   8. [jāti](#jāti) Geburt
+   9. [sthiti](#sthiti)
+   10. [jarā](#jarā) Alter
+   11. [anityatā](#anityatā) 
    12. name set (S. nāmakāya; T. ming gi tshogs; C. ming shen 名身)
    13. phrase set (S. padakāya; T. tshig gi tshogs; C. ju shen 句身)
    14. syllable set (S. vyañjanakāya; T. yi ge’i tshogs; C. wen shen 文身)
@@ -1141,9 +1141,9 @@ die 75 Dharmas [des Sarvāstivāda Abhidharma]
 
 ###  pañcaskandhāḥ
 
-**Übersetzungshypothese:** fünf Schäfte (d.h. fünf entrindete Äste/Zweige) s. [skandha](###skandha)
+**Übersetzungshypothese:** fünf Schäfte (d.h. fünf entrindete Äste/Zweige) s. [skandha](#skandha)
 
-[rūpa](###rūpa), [vedanā](###vedanā), [saṃjñā](###saṃjñā), [saṃskārāḥ](###saṃskāra), [vijñāna](###vijñāna)
+[rūpa](#rūpa), [vedanā](#vedanā), [saṃjñā](#saṃjñā), [saṃskārāḥ](#saṃskāra), [vijñāna](#vijñāna)
 
 **Klassische Nirukti:**
 
@@ -1338,7 +1338,7 @@ pa. paññā
 
 **Synonyme:**
 
-**Wortbildungen:** aus der selben Wurzel: saṃprajñā/sampañña, [vijñāna/viññāṇa](###vijñāna, pa. viññāṇa), abhijñā/abhiññā, prajñapti/paññatti „vorher bekanntgemacht“, vijñapti/viññatti, parijñā/pariññā, abhijñā/abhiññā, [saṃjñā/saññā](saṃjñā, pa. saññā),
+**Wortbildungen:** aus der selben Wurzel: saṃprajñā/sampañña, [vijñāna/viññāṇa](#vijñāna, pa. viññāṇa), abhijñā/abhiññā, prajñapti/paññatti „vorher bekanntgemacht“, vijñapti/viññatti, parijñā/pariññā, abhijñā/abhiññā, [saṃjñā/saññā](saṃjñā, pa. saññā),
 
 jñāti/ñāti cognatus „Bekannter/e, d.h. Verwandter“
 
@@ -1368,14 +1368,14 @@ bhāvanāmayī prajñā
 
 Sieben Gruppen:
 
-- [catvāri smṛtyupasthānāni](###catvāri smṛtyupasthānāni) | 
+- [catvāri smṛtyupasthānāni](#catvāri smṛtyupasthānāni) | 
 - [catvāri 
-prahāṇāni](###catvāri samyakprahāṇāni) | 
+prahāṇāni](#catvāri samyakprahāṇāni) | 
 - [catvāra ṛddhipādāḥ](catvāra ṛddhipādāḥ) | 
-- [pañcendriyāṇi](###pañcendriyāṇi) | 
-- [pañca balāni](###pañca balāni) | 
-- [sapta bodhyaṅgāni](###sapta bodhyaṅgāni) | 
-- [āryāṣṭāṅgamārgaḥ](###āryāṣṭāṅgamārgaḥ) | 
+- [pañcendriyāṇi](#pañcendriyāṇi) | 
+- [pañca balāni](#pañca balāni) | 
+- [sapta bodhyaṅgāni](#sapta bodhyaṅgāni) | 
+- [āryāṣṭāṅgamārgaḥ](#āryāṣṭāṅgamārgaḥ) | 
 
 **Śāstra:**
 
@@ -1403,11 +1403,11 @@ Brahma-cursus, Brahma-kursus
 
 **Locus Classicus:** Lehnwort aus der vedischen Tradition.
 
-**DN:** entweder brahman als Neutrum "das Absolute, die formlose Göttlichkeit" oder als Maskulinum "der Gott Brahmā" + [caryā](###caryā, cari, cariyā);  Halāyudha (10. Jh.) erklärt: "Die Weisen sagen, dass Brahmacariya/der Brahma-cursus die vollständige Kontrolle aller Fakultäten ist." ब्रह्मचर्यं बुधाः प्राहुः समस्तेन्द्रियसंयमम् (ARMH46).
+**DN:** entweder brahman als Neutrum "das Absolute, die formlose Göttlichkeit" oder als Maskulinum "der Gott Brahmā" + [caryā](#caryā, cari, cariyā);  Halāyudha (10. Jh.) erklärt: "Die Weisen sagen, dass Brahmacariya/der Brahma-cursus die vollständige Kontrolle aller Fakultäten ist." ब्रह्मचर्यं बुधाः प्राहुः समस्तेन्द्रियसंयमम् (ARMH46).
 
 brahman bṛh/barh "fördern, kräftigen, stärken, mehren"
 
-**Reflex:** für Reflexe von car siehe [caryā](###caryā, cari, cariyā)
+**Reflex:** für Reflexe von car siehe [caryā](#caryā, cari, cariyā)
 
 **Klassische Nirukti:**
 
@@ -1448,13 +1448,13 @@ mentation, thought
 - **Yaśomitra, Sphuṭābhidharmakośavyākhyā (SAKV S. 38-39):** 
   ***ṣaṇṇām anantarātītaṃ vijñānaṃ yad dhi. tan mana*** *iti.* ***ṣaṇṇām*** *iti nirdhāraṇe ṣaṣṭhī. teṣām eva madhye nānyad ity arthaḥ. anantaragrahaṇam anyavijñānavyavahitanivṛttyarthaṃ. yad dhi yasyānantaram anyavijñānāvyavahitaṃ. [Tib. 34b] tat tasyāśrayaḥ. vyavahitaṃ tu na tasyāśrayaḥ. anyasyāsāv āśrayaḥ. yasya tadavyavahitaṃ. ata evācittikāvasthāyāṃ cirātītam api samāpattipraveśacittaṃ vyutthānacittasyāśrayo bhavati. vijñānāntarāvyavadhānāt. atītagrahaṇaṃ pratyutpannanirāsārthaṃ. manovijñānaṃ hi āśrayi tasyām avasthāyāṃ pratyutapannaṃ. atas tad atītam iṣyate. tad eva caitad ucyate.* ***ṣaṣṭhāśrayaprasiddhyartham*** *iti. vijñānagrahanaṃ vedanādyanantarātītanivṛttyarthaṃ.* ***yad dhi. tan mana*** *iti jātinirdeśān na vīpsāprayogaḥ. vṛttau tu dravyapadārthābhidhitsayā vīpsāprayogaḥ. yadyat samanantaraniruddhaṃ vijñānaṃ tattan manodhātur iti. tadyathā sa eveti vistaraḥ. tadyathā sa eva putro 'nyasya pitrākhyāṃ labhate. tad eva phalam anyasya bījākhyāṃ. tathehāpi sa eva cakṣurādivijñānadhātur anyasyāśraya iti manodhātvākhyāṃ labhate.*
 
-siehe auch für weiteres: [citta](###citta)
+siehe auch für weiteres: [citta](#citta)
 
 ---
 
 ### *moha*
 
-- [pañcakleśaviṣa](###pañcakleśaviṣa)
+- [pañcakleśaviṣa](#pañcakleśaviṣa)
 
 ## ya
 
@@ -1482,7 +1482,7 @@ Leidenschaft, Begehren, Zuneigung
 
 von rañj "sich färben, in Aufregung geraten"
 
-- [pañcakleśaviṣa](###pañcakleśaviṣa)
+- [pañcakleśaviṣa](#pañcakleśaviṣa)
 ---
 
 ### *rūpa*
@@ -1571,7 +1571,7 @@ pa. viññāṇa
 
 **Synonyme:**
 
-**Wortbildungen:** aus der selben Wurzel: prajñā/paññā „Vorkenntnis", saṃprajñā/sampañña, abhijñā/abhiññā, prajñapti/paññatti „vorher bekanntgemacht", [vijñapti/viññatti](vijñapti, pa. viññatti), parijñā/pariññā, abhijñā/abhiññā, [saṃjñā, pa. saññā](###saṃjñā, pa. saññā) „Wiederkennen",
+**Wortbildungen:** aus der selben Wurzel: prajñā/paññā „Vorkenntnis", saṃprajñā/sampañña, abhijñā/abhiññā, prajñapti/paññatti „vorher bekanntgemacht", [vijñapti/viññatti](vijñapti, pa. viññatti), parijñā/pariññā, abhijñā/abhiññā, [saṃjñā, pa. saññā](#saṃjñā, pa. saññā) „Wiederkennen",
 
 jñāti/ñāti cognatus „Bekannter/e, d.h. Verwandter"
 
@@ -1720,7 +1720,7 @@ samodaya
 
 **Locus Classicus:**
 
-**DN:** Intensitätspräfix [sam-](###sam-) + ud- "auf" + aya von √i "gehen, wandern"; Hinaufgang
+**DN:** Intensitätspräfix [sam-](#sam-) + ud- "auf" + aya von √i "gehen, wandern"; Hinaufgang
 
 **Reflex:**
 
@@ -1750,7 +1750,7 @@ pa. saṅkhāra
 
 **Locus Classicus:**
 
-**DN:** allgemein gilt wohl Intensitätspräfix [sam-](###sam-) + √kṛ "machen, tun" von PIE *kʷer-1 "machen, gestalten" (IEW641-642). Die Nominalbildung von saṃ-s-kar ist dann saṃskāra. 
+**DN:** allgemein gilt wohl Intensitätspräfix [sam-](#sam-) + √kṛ "machen, tun" von PIE *kʷer-1 "machen, gestalten" (IEW641-642). Die Nominalbildung von saṃ-s-kar ist dann saṃskāra. 
 
 kṛṇoti saṃskāra und saṃskṛta, verweis auf Thieme in Studies Whatmough 268 (KEWA III 689)
 
@@ -1804,7 +1804,7 @@ pa. saññā
 
 **Locus Classicus:**
 
-**DN:** Präfix [sam-](###sam-) + √jñā "*kennen*, wissen" von PIE *ĝnō (IEW376-378) *jñāna-m* (**ĝnō-no-m*) "Kunde, Erkenntnis"
+**DN:** Präfix [sam-](#sam-) + √jñā "*kennen*, wissen" von PIE *ĝnō (IEW376-378) *jñāna-m* (**ĝnō-no-m*) "Kunde, Erkenntnis"
 
 **Reflex:** gr. gnôsis γνῶσις f. Erkenntnis, lat. *nōsco*; gr. agnoia ἄγνοια "Unwissenheit", lat. ignorantia, nescientia, skt. ajñāna; skt. *jñātár*, "Kenner", lat. *nōtor*  "Kenner, Bürge", nhd. Notar; skt. jñāti "Verwandter", lat. cō-gnātus "Verwandter", nhd. Bekannter; eng. to know/knowledge, nhd. Kognition, kennen, Kenntnis
 
@@ -1862,7 +1862,7 @@ pa. sammā
 
 **Locus Classicus:** z.b. der Achtfache Pfad
 
-**DN:** von [sam](###sam-)-y-√añc "zu**sam**men gerichtet, ver*eint*, ge*eint*" (sam="ein") (KEWA439) zu**sam**men-beugen, ko-rrekt
+**DN:** von [sam](#sam-)-y-√añc "zu**sam**men gerichtet, ver*eint*, ge*eint*" (sam="ein") (KEWA439) zu**sam**men-beugen, ko-rrekt
 
 **Reflex:**
 
@@ -1892,7 +1892,7 @@ py. yùn/mc. on 蘊, jpn. ウン, tib. phung po ཕུང་པོ་
 
 **Moderne Übersetzungen:** Aggregat, Konstituent, Haufen, Anhäufung, Daseinsgruppen, Gruppen, personality constituent
 
-**WH:**  unklar, Dhātu könnte √skhad  *skhadate* "zerreissen, spalten, zerbrechen" sein. Mayrhofer lehnt dies jedoch ab und sieht eine Ähnlichkeit zu Awestisch *skand-* "spalten" und versteht die primäre Bedeutung als "Baumast, Zweig" (KEWA506-507). Überraschend ist, dass PIE *(s)kā̆p (IEW930-933) "schneiden, spalten" in den Reflexen wie bereits in der Übersetzungshypothese gezeigt die Bedeutungsvielfalt überraschend nahe wiedergibt. Das Skandha auch einen Kriegerfürsten bezeichnet, passt ebenfalls gut zum Reflex Szepter. Die Bedeutung Menge, Haufen scheint mir ähnlich zustande gekommen zu sein wie beim Begriff *bhaya* was sowohl "Angst" als auch "Gefahr" bezeichnen kann. Ähnlich könnte man es bei *skandha* verstehen, was sowohl die "Schulter" als auch "das was zu schultern ist", d.h. die Last, der Haufen oder Stapel an gespaltenem Holz und Ästen, bezeichnen kann. Der *mahāaggikkhandho* im Upādānasutta SN12.52 ist daher "der große Feuerstapel", "das große Feuerbündel", "der große Feuerhaufen". Hier ist nur einfach nicht die Rede von einem *Lager-feuer* oder *bon-fire* (von bone fyre), sondern einem *Feuer-stapel* (möglicherweiße ist hier auch an eine Schichtung ähnlich einem Bestattungsfeuer zu denken). Zumindest führt das andauernde Brennen dieses Feuerstapels zu viel Leiden, wörtlich zum Leidensstapel (*dukkhakkhandha*). In seiner Kumulativen Bedeutung kann er aber auch als positiv konnotiert sein. Etwa wenn es um den Förderlich-stapel *puññakkhandha* handelt, also das Bündel welches die Schultern nicht Müde werden lässt, sondern den Lauf des Lebens erleichtert, also die angesammelten guten Taten, Worte und Gedanken (s. [puñña](###puṇya, pa. puñña)).
+**WH:**  unklar, Dhātu könnte √skhad  *skhadate* "zerreissen, spalten, zerbrechen" sein. Mayrhofer lehnt dies jedoch ab und sieht eine Ähnlichkeit zu Awestisch *skand-* "spalten" und versteht die primäre Bedeutung als "Baumast, Zweig" (KEWA506-507). Überraschend ist, dass PIE *(s)kā̆p (IEW930-933) "schneiden, spalten" in den Reflexen wie bereits in der Übersetzungshypothese gezeigt die Bedeutungsvielfalt überraschend nahe wiedergibt. Das Skandha auch einen Kriegerfürsten bezeichnet, passt ebenfalls gut zum Reflex Szepter. Die Bedeutung Menge, Haufen scheint mir ähnlich zustande gekommen zu sein wie beim Begriff *bhaya* was sowohl "Angst" als auch "Gefahr" bezeichnen kann. Ähnlich könnte man es bei *skandha* verstehen, was sowohl die "Schulter" als auch "das was zu schultern ist", d.h. die Last, der Haufen oder Stapel an gespaltenem Holz und Ästen, bezeichnen kann. Der *mahāaggikkhandho* im Upādānasutta SN12.52 ist daher "der große Feuerstapel", "das große Feuerbündel", "der große Feuerhaufen". Hier ist nur einfach nicht die Rede von einem *Lager-feuer* oder *bon-fire* (von bone fyre), sondern einem *Feuer-stapel* (möglicherweiße ist hier auch an eine Schichtung ähnlich einem Bestattungsfeuer zu denken). Zumindest führt das andauernde Brennen dieses Feuerstapels zu viel Leiden, wörtlich zum Leidensstapel (*dukkhakkhandha*). In seiner Kumulativen Bedeutung kann er aber auch als positiv konnotiert sein. Etwa wenn es um den Förderlich-stapel *puññakkhandha* handelt, also das Bündel welches die Schultern nicht Müde werden lässt, sondern den Lauf des Lebens erleichtert, also die angesammelten guten Taten, Worte und Gedanken (s. [puñña](#puṇya, pa. puñña)).
 
 **Reflex:** von PIE *(s)kā̆p leiten sich u.a. ab: gr. *scēptrum σκη̃πτρον* "Stab, Szepter", lat. *scapulae*  "Schulterblatt, Schulter",  lat. *scāpus* "Schaft, Stiel, Stengel, Stamm", lat. scæpio "Stiel, Samenstengel, Samenstängel, Stamm", lat. *scōpa* "dünner Zweig, Reis", Pl. "Reisigbesen";   ahd. *skaft*  "Schaft, Speer", nhd. schaffen, schaben, schöpfen, Schaft
 
@@ -1910,8 +1910,8 @@ py. yùn/mc. on 蘊, jpn. ウン, tib. phung po ཕུང་པོ་
 
 **Mātrikā:**
 
-- [pañcaskandhāḥ](###pañcaskandhāḥ)
-- [pañcopādānaskandhāḥ](###pañcopādānaskandhāḥ)
+- [pañcaskandhāḥ](#pañcaskandhāḥ)
+- [pañcopādānaskandhāḥ](#pañcopādānaskandhāḥ)
 
 ---
 
@@ -1921,7 +1921,7 @@ zhu 住, T. gnas pa
 
 continuance, maturation
 
-- [pañcasaptatidharmāḥ](###pañcasaptatidharmāḥ)  
+- [pañcasaptatidharmāḥ](#pañcasaptatidharmāḥ)  
 
 ---
 
