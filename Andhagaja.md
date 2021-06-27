@@ -1707,6 +1707,13 @@ Buddhaghosa in SUMAṄGALAVILĀSINĪ (DN, sīlakkhandhavaggaṭṭhakathā, 1. b
 Präfix welches Intensität ausdrückt, von PIE *sem- "eins, in eins zu**sam**men, einheitlich, **sam**t, **m**it "(IEW902-905). Gemeinsame Reflexe sind auch **sin**gular, **sim**pel "einfach", **samm**eln "einigen", Ver**samm**lung, gr. ómos όμος "gleich". Im Griechischen steht auch syn- σύν "zusammen mit, gemeinsam" und im Latein hat lat. con- eine vergleichbare Funktion. Verwand sind auch skt. sa- wie **sa**kṛt "einmal", **sa**ha "mit", **sam**a- "irgendeiner, gleich, eben, omnis". Es ist also keinesfalls alles direkt mit Ko- oder Kon- zu übertragen was sich besonders bei pratītyasamutpāda verhängnisvoll zeigte. Sam- drückt häufig lediglich eine Betonung, Stärkung, Steigerung, Intensivierung aus, z.B. pūrṇa "voll, gefüllt" + sam- = saṃpūrṇa "voll(kommen)gefüllt" etc.
 
 ---
+### samādhi
+
+die *Samm*lung
+
+e.g. sīlaṃ samādhiyante 
+
+NYANATILOKA: »Die Einspitzigkeit des Geistes (cittekaggatā), Bruder Visākha, gilt als die Sammlung« (M. 44).
 
 ### *samudaya*
 
