@@ -105,7 +105,7 @@ restlessnes, mental agitation
 
   *tatra ṣaṭ samādhyāvaraṇāni |  tadyathā - kausīdyam, mānam, śāṭhyam, auddhatyam, anābhogaḥ, satyābhogaśceti | |*
 
-  "Es gibt sechs Hindernisse des Samādhi, nämlich: "
+  "Es gibt sechs Hindernisse der Sammlung (Samādhi), nämlich: "
 
 ---
 
