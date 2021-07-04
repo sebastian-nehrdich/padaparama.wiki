@@ -477,7 +477,7 @@ Auge
 
 **(Klassische Übersetzungen Chi., Tib., Jpn.)**
 
-**Übersetzungshypothese:** Qual, Klemme, Schmerz?
+**Übersetzungshypothese:** Qual, Klemme, Schmerz, Stress?
 
 **Moderne Übersetzungen:** Befleckung, Verunreinigung, defilement, afflictive emotions, afflictions
 
